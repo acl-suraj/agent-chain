@@ -1,0 +1,41 @@
+{
+  "original_text": "Artificial intelligence is revolutionizing the way software developers build applications, enabling them to create more intelligent and responsive systems.",
+  "source_language": "English",
+  "target_language": "Hindi",
+  "single_agent": {
+    "translation": "कृत्रिम बुद्धिमत्ता सॉफ़्टवेयर डेवलपर्स के एप्लिकेशन बनाने के तरीके में क्रांतिकारी बदलाव ला रही है, जिससे वे अधिक बुद्धिमान और प्रतिक्रियाशील सिस्टम बनाने में सक्षम हो रहे हैं।",
+    "score": 8,
+    "metrics": {
+      "execution_time_seconds": 8.845,
+      "llm_call_count": 1,
+      "revision_count": 0,
+      "token_usage": {
+        "prompt_tokens": 140,
+        "completion_tokens": 58,
+        "total_tokens": 198
+      },
+      "final_score": 8,
+      "estimated_cost": null,
+      "cost_note": "Cost calculation not available"
+    }
+  },
+  "multi_agent": {
+    "translation": "आर्टिफिशियल इंटेलिजेंस सॉफ्टवेयर डेवलपर्स के ऐप्लिकेशन बनाने के तरीके में क्रांतिकारी बदलाव ला रही है, जिससे वे अधिक बुद्धिमान और रिस्पॉन्सिव सिस्टम बनाने में सक्षम हो रहे हैं।",
+    "score": 10,
+    "status": "APPROVED",
+    "revisions": 0,
+    "metrics": {
+      "execution_time_seconds": 41.63,
+      "llm_call_count": 2,
+      "revision_count": 0,
+      "token_usage": {
+        "prompt_tokens": 398,
+        "completion_tokens": 64,
+        "total_tokens": 462
+      },
+      "final_score": 10,
+      "estimated_cost": null,
+      "cost_note": "Cost calculation not available"
+    }
+  }
+}

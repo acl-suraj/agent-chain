@@ -1,0 +1,19 @@
+# Google Gemini API
+google-generativeai>=0.3.0
+
+# Data validation
+pydantic>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
+# Testing
+pytest>=7.4.0
+pytest-mock>=3.11.0
+
+# Optional: Type checking (uncomment if needed)
+# mypy>=1.5.0
+
+# Optional: Code formatting (uncomment if needed)
+# black>=23.7.0
+# ruff>=0.0.285
